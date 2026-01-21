@@ -1,0 +1,6 @@
+import { VoraClient } from "@vora/sdk";
+
+const client = new VoraClient({
+  network: "mainnet",
+  wallet: process.env.PRIVATE_KEY
+});
