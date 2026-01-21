@@ -1,0 +1,2 @@
+await client.deployAgent();
+console.log("AI agent deployed successfully!");
